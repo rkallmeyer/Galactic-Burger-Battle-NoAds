@@ -1,0 +1,50 @@
+1	Gunner	Get a shot accuracy above 25%	gunner.jpg
+2	Marksman	Get a shot accuracy above 50%.	marksman.jpg
+3	Sharpshooter	Get a shot accuracy above 75%.	sharpshooter.jpg 
+4	Sniper	Get a shot accuracy above 95%.	sniper.jpg
+5	Little Gherkin	Beat level 16.	littleGherkin.jpg
+6	BArium, CObalt & Nitrogen	Beat level 26.	bacon.jpg
+7	Beat your Meat	Beat level 36.	beatMeat.jpg
+8	Lettuce Prey	Beat level 46.	lettuce.jpg
+9	Where's the beef?	Beat level 56.	whereBeef.jpg
+10	Big Cheese	Beat level 66.	bigCheese.jpg
+11	Don't Cry	Beat level 76.	dontCry.jpg
+12	French Fried Maters	Beat level 86.	mater.jpg
+13	Big Dill	Beat level 96.	bigDill.jpg
+14	The Big Trophy	Beat level 99 (win the game).	bigTrophy.jpg
+15	Kamikaze	Killed a baddy with your ship.	kamikaze.jpg
+16	Catch Up	Get a ketchup packet.	ketchup.jpg
+17	Mustard? Don't let's be silly.	Get a mustard packet.	mustard.jpg
+18	Going Green	Get an energy packet.	goingGreen.jpg
+19	Relish the Thought	Get a relish packet.	relish.jpg
+20	Cinco de Mayo	Get 5 mayo packets in one game.		mayoBottle.jpg
+21	Double Trouble	Get 2 of the same packet in a row.	doubleTrouble.jpg
+22	Triple Threat	Get 3 of the same packet in a row.	tripleThreat.jpg
+23	Triforce	Get 3 relish packets in a row.	triforce.jpg
+24	Condiment Connoisseur	Get ketchup, mustard, mayo and relish packets in one game.	condimentAll.jpg
+25	1 Shot 1 Kill	Kill a baddy with the first shot of the game.	1shot1kill.jpg
+26	1 Shot 2 Kills	Shoot 2 Baddies with one relish shot.	1shot2kills.jpg
+27	Are you lost?	Touch both left and right arrows at the same time.	lost.jpg
+28	Lefty	Play a full game with the Fire button on the left.	lefty.jpg
+29	Switch Hitter	Switch Fire button position twice in one game.	switchHitter.jpg
+31	Pause for the Cause	Clicked the options button during a game.	pause.jpg
+30	To Be Continued	Resume a saved game.	tbc.jpg
+33	Honor Grad	Complete the tutorial twice.	honorGrad.jpg
+32	Stop Go Stop Go Stop	Pause the game 3 times in one level.	stopGoStop.jpg
+34	Department of Redundancy Department	Kill a pickle with relish.	slider.jpg
+35	Edge of the Known Universe	Touch both the left and right sides of the screen with your ship in one level.	universe2.jpg
+36	Are you still there?	Keep your ship still for 10 seconds without losing a life or firing a shot.		areYouStillThere.jpg
+37	You Suck	Lose all of your lives before level 3.	youSuck.jpg
+38	You Really Suck	Die within the first 30 seconds of the game.	reallySuck.jpg
+39	Pathetic	Lose all your lives with a score of 0.	pathetic.jpg
+40	Burnin' Daylight	Die from running out of energy.		burninDaylight.jpg
+41	Glutton for Punishment	Get killed twice in one level.	gluttonPunishment.jpg
+42	Masochist	Get killed 4 times in one level.	kingOfPain.jpg
+43	Little Ship Collector	Have 5 extra lives.		shipCollector.jpg
+44	Stayin' Alive	Make it through 20 levels without being killed.		stayinAlive.jpg
+45	600000 Milliseconds	Play one game for 10 minutes.	600k.jpg
+46	Swifty	Beat a level in less than 15 seconds.	swifty.jpg
+47	Sandwich Slayer	Beat a boss in less than 30 seconds.	sandwichSlayer.jpg
+48	Ammo Hog	Fire more than 5000 shots in one game.	ammoHog.jpg
+49	Look At 'Em Go	Have an entire formation of baddies on the screen at the same time.	lookAtem.jpg
+50	1up	Earn an extra life from the home screen.	1up.jpg
